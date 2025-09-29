@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+ <script
+    src="https://sf-cdn.coze.com/obj/unpkg-va/flow-platform/chat-app-sdk/1.2.0-beta.6/libs/oversea/index.js"></script>
+  <script>
+    new CozeWebSDK.WebChatClient({
+      config: {
+        bot_id: '7554648375673683980',
+      },
+      componentProps: {
+        title: 'Coze',
+      },
+      auth: {
+        type: 'token',
+        token: 'pat_6rBF9C6MQAw0NUbI8VHyyBLnCyDQutiFlzj949i15Co1etSskOxQ1buQv8fdXonM',
+        onRefreshToken: function () {
+          return 'pat_6rBF9C6MQAw0NUbI8VHyyBLnCyDQutiFlzj949i15Co1etSskOxQ1buQv8fdXonM'
+        }
+      }
+    });
+  </script>
+</body>
+
+</html>
